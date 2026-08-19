@@ -1,0 +1,9 @@
+{
+  "server": "SERVER_NAME",
+  "database": "DATABASE_NAME",
+  "trusted_connection": true,
+  "username": "",
+  "password": "",
+  "odbc_driver": "",
+  "encrypt": false
+}
